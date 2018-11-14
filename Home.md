@@ -2,21 +2,21 @@
 
 | name                                            | set   | # points raw | # points npz |
 |-------------------------------------------------|-------|--------------|--------------|
-| `sg27_station4_intensity_rgb`                   | train |  280,994,776 |  3,193,565   |
-| `sg27_station5_intensity_rgb`                   | train |  218,272,134 |  3,747,586   |
+| `bildstein_station1_xyz_intensity_rgb`          | train |   29,697,591 |  1,067,441   |
+| `bildstein_station3_xyz_intensity_rgb`          | train |   23,995,481 |  1,266,791   |
+| `bildstein_station5_xyz_intensity_rgb`          | train |   24,919,498 |  1,483,879   |
+| `domfountain_station1_xyz_intensity_rgb`        | train |   44,990,641 |    842,532   |
+| `domfountain_station2_xyz_intensity_rgb`        | train |   41,268,288 |    841,896   |
+| `domfountain_station3_xyz_intensity_rgb`        | train |   35,207,289 |  1,066,277   |
+| `neugasse_station1_xyz_intensity_rgb`           | train |   50,122,464 |  1,660,690   |
+| `sg27_station1_intensity_rgb`                   | train |  322,088,562 |  4,628,578   |
+| `sg27_station2_intensity_rgb`                   | train |  496,702,861 |  2,929,917   |
+| `sg27_station4_intensity_rgb`                   | valid |  280,994,776 |  3,193,565   |
+| `sg27_station5_intensity_rgb`                   | valid |  218,272,134 |  3,747,586   |
 | `sg27_station9_intensity_rgb`                   | train |  222,908,912 |  3,275,825   |
-| `sg28_station4_intensity_rgb`                   | train |  258,720,948 |  2,514,756   |
-| `untermaederbrunnen_station1_xyz_intensity_rgb` | train |   27,977,429 |  1,009,747   |
-| `untermaederbrunnen_station3_xyz_intensity_rgb` | train |   28,059,319 |    770,059   |
-| `bildstein_station1_xyz_intensity_rgb`          | valid |   29,697,591 |  1,067,441   |
-| `bildstein_station3_xyz_intensity_rgb`          | valid |   23,995,481 |  1,266,791   |
-| `bildstein_station5_xyz_intensity_rgb`          | valid |   24,919,498 |  1,483,879   |
-| `domfountain_station1_xyz_intensity_rgb`        | valid |   44,990,641 |    842,532   |
-| `domfountain_station2_xyz_intensity_rgb`        | valid |   41,268,288 |    841,896   |
-| `domfountain_station3_xyz_intensity_rgb`        | valid |   35,207,289 |  1,066,277   |
-| `neugasse_station1_xyz_intensity_rgb`           | valid |   50,122,464 |  1,660,690   |
-| `sg27_station1_intensity_rgb`                   | valid |  322,088,562 |  4,628,578   |
-| `sg27_station2_intensity_rgb`                   | valid |  496,702,861 |  2,929,917   |
+| `sg28_station4_intensity_rgb`                   | valid |  258,720,948 |  2,514,756   |
+| `untermaederbrunnen_station1_xyz_intensity_rgb` | valid |   27,977,429 |  1,009,747   |
+| `untermaederbrunnen_station3_xyz_intensity_rgb` | valid |   28,059,319 |    770,059   |
 | `birdfountain_station1_xyz_intensity_rgb`       | test  |   40,133,912 |              |
 | `castleblatten_station1_intensity_rgb`          | test  |   31,806,225 |              |
 | `castleblatten_station5_xyz_intensity_rgb`      | test  |   49,152,311 |              |
