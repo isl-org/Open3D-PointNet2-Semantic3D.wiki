@@ -245,7 +245,7 @@ Overall accuracy
 | `sg27_station2_intensity_rgb`                   | train |  496,702,861 |  2,929,917   |
 | `sg27_station4_intensity_rgb`                   | valid |  280,994,776 |  3,193,565   |
 | `sg27_station5_intensity_rgb`                   | valid |  218,272,134 |  3,747,586   |
-| `sg27_station9_intensity_rgb`                   | train |  222,908,912 |  3,275,825   |
+| `sg27_station9_intensity_rgb`                   | valid |  222,908,912 |  3,275,825   |
 | `sg28_station4_intensity_rgb`                   | valid |  258,720,948 |  2,514,756   |
 | `untermaederbrunnen_station1_xyz_intensity_rgb` | valid |   27,977,429 |  1,009,747   |
 | `untermaederbrunnen_station3_xyz_intensity_rgb` | valid |   28,059,319 |    770,059   |
